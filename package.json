@@ -1,0 +1,24 @@
+{
+  "name": "resumeforge",
+  "version": "1.0.0",
+  "description": "One-page resume builder with live preview and PDF export",
+  "main": "src/main.jsx",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "Baba Swift",
+  "license": "MIT",
+  "type": "module",
+  "private": "true",
+  "dependencies": {
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.4",
+    "vite": "^7.3.1"
+  }
+}
